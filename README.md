@@ -1,57 +1,110 @@
 # Operating System Project
 
-A C-based Operating Systems project implementing fundamental concepts of process scheduling, job management, and resource allocation.
+A modular C-based Operating Systems project that demonstrates fundamental OS concepts through practical implementation of CPU scheduling, job management, resource allocation, and deadlock avoidance.
 
 ## Overview
 
-This project explores important Operating System concepts through practical implementation using the C programming language.
+This project implements essential Operating System functionalities using the C programming language. It is designed to demonstrate how operating systems manage processes, schedule CPU execution, handle jobs, and allocate system resources efficiently.
 
-It includes separate modules for scheduling algorithms, job management, resource allocation, and logging.
+The project follows a modular programming approach, separating functionalities into individual source and header files for better organization and maintainability.
 
-## Implemented Concepts
+## Features & Implementations
 
-- CPU Scheduling
+### 1. CPU Scheduling
+Implementation of CPU scheduling algorithms to understand process execution and scheduling strategies.
+
 - First Come First Serve (FCFS)
 - Round Robin Scheduling
 - Priority Scheduling
-- Banker's Algorithm
-- Job Management
-- Resource Allocation
+
+### 2. Resource Allocation
+- Implementation of Banker's Algorithm.
+- Deadlock avoidance through safe-state evaluation.
+- Resource allocation and process management.
+
+### 3. Job Management
+- Job-related operations.
+- Modular job management implementation.
+
+### 4. Logging
+- Separate logging module for project-related operations.
 
 ## Technologies Used
 
-- Programming Language: C
-- Compiler: GCC
-- Build Tool: Makefile
+| Technology | Purpose |
+|---|---|
+| C | Core programming language |
+| GCC | C compiler |
+| Makefile | Build automation |
+| Header Files (.h) | Modular code organization |
 
 ## Project Structure
 
-| File | Description |
-|---|---|
-| main.c | Main program |
-| banker.c / banker.h | Resource allocation |
-| scheduling.c / scheduling.h | Scheduling implementation |
-| job.c / job.h | Job management |
-| logger.c / logger.h | Logging functionality |
-| test_*.c | Test programs |
-| Makefile | Build configuration |
+```text
+Operating-System-Project/
+│
+├── main.c
+├── banker.c
+├── banker.h
+├── job.c
+├── job.h
+├── logger.c
+├── logger.h
+├── scheduling.c
+├── scheduling.h
+│
+├── test_banker.c
+├── test_fcfs.c
+├── test_job.c
+├── test_priority.c
+├── test_rr.c
+│
+├── Makefile
+├── README.md
+└── .gitignore
+```
 
-## How to Run
+## How to Build and Run
 
-1. Clone this repository.
-2. Navigate to the project directory.
-3. Compile using the provided Makefile.
-4. Execute the generated program.
+### Prerequisites
+- GCC Compiler
+- Make utility
+
+### Steps
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/hasinipaleti/Operating-System-Project.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd Operating-System-Project
+```
+
+3. Compile the project:
+
+```bash
+make
+```
+
+4. Run the generated executable using its name as specified in the Makefile.
 
 ## Learning Outcomes
 
-- Understanding CPU scheduling algorithms.
-- Understanding resource allocation and deadlock avoidance.
-- Implementing OS concepts using C.
-- Working with modular programming and header files.
-- Using Makefiles to build C projects.
+Through this project, the following concepts were explored:
+
+- Implementation of CPU scheduling algorithms.
+- Understanding process and job management.
+- Understanding resource allocation.
+- Applying Banker's Algorithm for deadlock avoidance.
+- Modular programming using C.
+- Organizing and building multi-file C projects using Makefile
+
+Computer Science and Engineering
 
 ---
 
-**Language:** C  
-**Domain:** Operating Systems
+*An academic project demonstrating practical implementation of fundamental Operating System concepts using C.*
