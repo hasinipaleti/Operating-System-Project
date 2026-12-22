@@ -1,0 +1,14 @@
+# Object files
+*.o
+
+# Executable files
+*.exe
+campuscompute
+test_banker
+test_fcfs
+test_job
+test_priority
+test_rr
+
+# Temporary files
+*.tmp
